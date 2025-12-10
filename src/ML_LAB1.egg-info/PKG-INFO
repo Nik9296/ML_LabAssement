@@ -1,0 +1,17 @@
+Metadata-Version: 2.4
+Name: ML_LAB1
+Version: 0.0.0
+Summary: A small python package for ml app
+Home-page: https://github.com//ML_LAB
+Author: 
+Author-email: navnishpaXX7XXX@gmail.com
+Project-URL: Bug Tracker, https://github.com//ML_LAB/issues
+Description-Content-Type: text/markdown
+Dynamic: author-email
+Dynamic: description
+Dynamic: description-content-type
+Dynamic: home-page
+Dynamic: project-url
+Dynamic: summary
+
+hello
